@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Junpeng Zhou — mathematics, extremal combinatorics, graph theory and hypergraph Turán problems. Academic research and publications.">
+<meta name="theme-color" content="#f9f8f4">
+<title>Junpeng Zhou | Mathematics</title>
+<style>
+:root{--ink:#172d35;--muted:#526267;--accent:#17695d;--paper:#f9f8f4;--line:#d9dfd9;--white:#fff;--max:1120px}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:95px}
+body{margin:0;color:var(--ink);background:var(--paper);font-family:Arial,Helvetica,sans-serif;line-height:1.62;-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-underline-offset:3px}a:hover{color:#0c463e}a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+.skip{position:absolute;top:-80px;padding:12px;background:white;z-index:10}.skip:focus{top:6px}
+header{position:sticky;top:0;z-index:5;background:rgba(249,248,244,.96);border-bottom:1px solid var(--line);backdrop-filter:blur(10px)}
+nav{max-width:var(--max);padding:17px 28px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.brand{font-family:Georgia,'Times New Roman',serif;font-size:21px;font-weight:bold;text-decoration:none;color:var(--ink);white-space:nowrap}
+.navlinks{display:flex;gap:28px;align-items:center;flex-wrap:wrap}.navlinks a{color:var(--muted);font-size:14px;text-decoration:none;font-weight:600}.navlinks a:hover{color:var(--accent);text-decoration:underline}
+main{max-width:var(--max);margin:auto;padding:0 28px}
+.hero{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:64px;align-items:start;padding:72px 0 56px;border-bottom:1px solid var(--line)}
+h1,h2,h3{line-height:1.2;margin:0}h1{font:normal clamp(46px,7vw,78px)/1.05 Georgia,'Times New Roman',serif;letter-spacing:-.045em}
+.names{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}.chinese{font-size:22px;color:var(--muted);letter-spacing:.08em;font-weight:400}
+.role{font-size:17px;color:var(--accent);font-weight:600;margin:17px 0 20px}
+.intro{font-size:18px;max-width:650px;margin:0 0 18px;line-height:1.75;color:#344a50}
+.button{display:inline-block;color:white;background:var(--accent);padding:10px 17px;border-radius:4px;text-decoration:none;font-weight:bold;font-size:14px;margin-top:12px}
+.button:hover{background:#10564c;color:white}
+.secondary{margin-left:15px;display:inline-block;font-size:14px}
+.profile{border-left:3px solid var(--accent);padding:8px 0 8px 27px;margin-top:15px}
+.profile h2{font:normal 23px Georgia,'Times New Roman',serif;margin-bottom:16px}.profile dl{margin:0}.profile dt{font-weight:bold;color:var(--muted);font-size:12px;letter-spacing:.09em;text-transform:uppercase;margin:16px 0 4px}.profile dd{margin:0;overflow-wrap:anywhere;line-height:1.5;font-size:15px}
+.section{padding:47px 0;border-bottom:1px solid var(--line)}
+.section-heading{font:normal 35px/1.15 Georgia,'Times New Roman',serif;letter-spacing:-.02em;margin-bottom:20px}
+.research-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.topic{border-top:2px solid #96b3a8;padding:15px 0 0}.topic h3{font-size:17px;margin-bottom:6px}.topic p{font-size:15px;color:var(--muted);margin:0}
+.pub-top{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.pub-top .section-heading{margin-bottom:4px}
+.note{font-size:14px;color:var(--muted);margin:8px 0 20px}
+.toolbar{display:flex;gap:10px;align-items:center;margin:18px 0 14px;flex-wrap:wrap}
+input,select{font:inherit;border:1px solid #bccbc3;border-radius:4px;background:#fff;padding:10px 12px;color:var(--ink);font-size:14px}
+input{flex:1;min-width:180px}select{min-width:130px}
+.result-count{font-size:13px;color:var(--muted);margin-left:auto}
+.year-group{display:grid;grid-template-columns:90px minmax(0,1fr);border-top:1px solid var(--line);padding:20px 0 8px;gap:22px}.year{font:normal 25px Georgia,'Times New Roman',serif;color:var(--accent);padding-top:5px}
+.paper-list{margin:0;padding:0;list-style:none}
+.publication{padding:0 0 17px;margin:0 0 17px;border-bottom:1px solid #e6e9e3}
+.publication:last-child{border-bottom:none;margin-bottom:0}
+.publication h3{font:normal 19px/1.42 Georgia,'Times New Roman',serif;margin:0 0 5px;color:var(--ink)}
+.paper-link{color:var(--ink);text-decoration:none}.paper-link span{font-family:Arial,sans-serif;color:var(--accent);font-size:13px;white-space:nowrap}.paper-link:hover{text-decoration:underline;color:var(--accent)}
+.authors,.citation{margin:0;color:var(--muted);font-size:14px;line-height:1.58}
+.authors strong{color:var(--ink);font-weight:700}.citation em{color:#36565a}
+#empty{padding:22px;background:white;border:1px solid var(--line);color:var(--muted)}[hidden]{display:none!important}
+.contact p{margin:8px 0;color:var(--muted)}footer{max-width:var(--max);padding:25px 28px 40px;margin:auto;color:var(--muted);font-size:13px}
+@media(max-width:760px){nav{flex-direction:column;align-items:flex-start;padding:13px 20px;gap:8px}.navlinks{gap:19px}.navlinks a{font-size:13px}main{padding:0 20px}.hero{grid-template-columns:1fr;gap:26px;padding:43px 0 36px}.profile{margin:0}.research-grid{grid-template-columns:1fr;gap:18px}.section{padding:33px 0}.year-group{grid-template-columns:1fr;gap:10px}.year{font-size:23px}.publication h3{font-size:18px}.intro{font-size:16px}.result-count{margin-left:0;width:100%}html{scroll-padding-top:115px}}
+@media print{header,.toolbar,.button,.secondary,footer{display:none}.hero{padding:15px 0 22px;grid-template-columns:1fr;gap:15px}.profile{padding-left:15px}.section{padding:18px 0}body{background:white;color:black}main{padding:0}.publication{break-inside:avoid}.year-group{grid-template-columns:60px 1fr;gap:10px}.publication h3{font-size:15px}.authors,.citation{font-size:11px}h1{font-size:42px}.section-heading{font-size:25px}a{color:inherit;text-decoration:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><nav aria-label="Main navigation"><a class="brand" href="#about">Junpeng Zhou</a><div class="navlinks"><a href="#about">About</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="#contact">Contact</a></div></nav></header>
+<main id="main">
+<section class="hero" id="about" aria-labelledby="name">
+<div>
+<div class="names"><h1 id="name">Junpeng Zhou</h1><span class="chinese" lang="zh">周鋆鹏</span></div>
+<p class="role">PhD in Mathematics, Shanghai University</p>
+<p class="intro">I work in graph theory and extremal combinatorics, with a particular interest in Turán-type problems for hypergraphs and the structure of extremal configurations.</p>
+<p class="intro">My doctoral research was carried out at Shanghai University, including a research visit to the Alfréd Rényi Institute of Mathematics in Budapest, Hungary.</p>
+<a class="button" href="#publications">View publications</a><a class="secondary" href="mailto:junpengzhou@shu.edu.cn">Email me</a>
+</div>
+<aside class="profile" aria-label="Academic background">
+<h2>Academic background</h2>
+<dl><dt>Education</dt><dd>PhD in Mathematics<br>Shanghai University</dd>
+<dt>Research visit</dt><dd>HUN-REN Alfréd Rényi Institute of Mathematics, Budapest</dd>
+<dt>Research areas</dt><dd>Extremal graph theory · Hypergraph theory · Spectral graph theory</dd>
+<dt>Email</dt><dd><a href="mailto:junpengzhou@shu.edu.cn">junpengzhou@shu.edu.cn</a></dd></dl>
+</aside>
+</section>
+<section id="research" class="section">
+<h2 class="section-heading">Research interests</h2>
+<div class="research-grid"><article class="topic"><h3>Extremal hypergraph theory</h3><p>Turán numbers for Berge hypergraphs, graph expansions, and suspensions.</p></article><article class="topic"><h3>Matching-restricted extremal problems</h3><p>Exact and asymptotic extremal results for hypergraphs with bounded matching number, including generalized Turán problems.</p></article><article class="topic"><h3>Spectral extremal problems</h3><p>Spectral radii and extremal structures of graphs and uniform hypergraphs.</p></article></div>
+</section>
+<section id="publications" class="section">
+<div class="pub-top"><h2 class="section-heading">Publications</h2></div>
+<p class="note">Journal articles, including accepted papers. ∗ Corresponding author.</p>
+<div class="toolbar" aria-label="Publication filters">
+<input id="search" type="search" placeholder="Search titles, authors, journals…" aria-label="Search publications"><select id="year-filter" aria-label="Filter by year"><option value="">All years</option><option value="2027">2027</option><option value="2026">2026</option><option value="2025">2025</option><option value="2024">2024</option><option value="2022">2022</option><option value="2021">2021</option></select><span class="result-count" id="count" aria-live="polite">15 articles</span></div>
+<div id="pub-list"><section class="year-group" data-year="2027" aria-label="Publications from 2027"><h2 class="year">2027</h2><ol class="paper-list"><li class="publication" data-year="2027"><h3><a class="paper-link" href="https://doi.org/10.1016/j.disc.2026.115540" target="_blank" rel="noopener noreferrer">On Turán-type problems for Berge matchings <span aria-hidden="true">↗</span></a></h3><p class="authors">Xiamiao Zhao, Zixuan Yang, Yichen Wang, Yuhang Bai, <strong>Junpeng Zhou</strong></p><p class="citation"><em>Discrete Mathematics</em> 350 (2027), 115540</p></li><li class="publication" data-year="2027"><h3><a class="paper-link" href="https://doi.org/10.1016/j.disc.2026.115533" target="_blank" rel="noopener noreferrer">On Turán problems for Berge forests <span aria-hidden="true">↗</span></a></h3><p class="authors"><strong>Junpeng Zhou</strong>, Dániel Gerbner, Xiying Yuan</p><p class="citation"><em>Discrete Mathematics</em> 350 (2027), 115533</p></li><li class="publication" data-year="2027"><h3><a class="paper-link" href="https://doi.org/10.1016/j.disc.2026.115403" target="_blank" rel="noopener noreferrer">The Turán number of Berge matchings <span aria-hidden="true">↗</span></a></h3><p class="authors">Yichen Wang, Zixuan Yang, Xiamiao Zhao, Yuhang Bai, <strong>Junpeng Zhou</strong><sup>∗</sup></p><p class="citation"><em>Discrete Mathematics</em> 350 (2027), 115403</p></li></ol></section><section class="year-group" data-year="2026" aria-label="Publications from 2026"><h2 class="year">2026</h2><ol class="paper-list"><li class="publication" data-year="2026"><h3>On Turán problems for disjoint unions of expansions</h3><p class="authors"><strong>Junpeng Zhou</strong>, Xiying Yuan</p><p class="citation"><em>Acta Mathematica Sinica, English Series</em> Accepted, December 2026</p></li><li class="publication" data-year="2026"><h3><a class="paper-link" href="https://doi.org/10.1002/jgt.70145" target="_blank" rel="noopener noreferrer">The Turán number of Berge paths <span aria-hidden="true">↗</span></a></h3><p class="authors">Xin Cheng, Dániel Gerbner, Hilal Hama Karim, Shujing Miao, <strong>Junpeng Zhou</strong><sup>∗</sup></p><p class="citation"><em>Journal of Graph Theory</em> (2026), 1–16 · Early View</p></li><li class="publication" data-year="2026"><h3><a class="paper-link" href="https://doi.org/10.1016/j.disc.2025.114887" target="_blank" rel="noopener noreferrer">On Turán problems for suspension hypergraphs <span aria-hidden="true">↗</span></a></h3><p class="authors">Xin Cheng, Dániel Gerbner, Hilal Hama Karim, <strong>Junpeng Zhou</strong></p><p class="citation"><em>Discrete Mathematics</em> 349 (2026), 114887</p></li><li class="publication" data-year="2026"><h3><a class="paper-link" href="https://doi.org/10.1016/j.disc.2025.114772" target="_blank" rel="noopener noreferrer">Linear Turán problems with bounded matching number in hypergraphs <span aria-hidden="true">↗</span></a></h3><p class="authors"><strong>Junpeng Zhou</strong>, Xiying Yuan</p><p class="citation"><em>Discrete Mathematics</em> 349 (2026), 114772</p></li></ol></section><section class="year-group" data-year="2025" aria-label="Publications from 2025"><h2 class="year">2025</h2><ol class="paper-list"><li class="publication" data-year="2025"><h3><a class="paper-link" href="https://doi.org/10.1016/j.ejc.2025.104155" target="_blank" rel="noopener noreferrer">On hypergraph Turán problems with bounded matching number <span aria-hidden="true">↗</span></a></h3><p class="authors">Dániel Gerbner, Casey Tompkins, <strong>Junpeng Zhou</strong></p><p class="citation"><em>European Journal of Combinatorics</em> 127 (2025), 104155</p></li><li class="publication" data-year="2025"><h3><a class="paper-link" href="https://doi.org/10.1016/j.disc.2025.114592" target="_blank" rel="noopener noreferrer">Turán problems for star-path forests in hypergraphs <span aria-hidden="true">↗</span></a></h3><p class="authors"><strong>Junpeng Zhou</strong>, Xiying Yuan</p><p class="citation"><em>Discrete Mathematics</em> 348 (2025), 114592</p></li><li class="publication" data-year="2025"><h3><a class="paper-link" href="https://doi.org/10.1016/j.dam.2024.12.008" target="_blank" rel="noopener noreferrer">A note on stability results for Berge-<i>K</i><sub><i>s,t</i></sub> hypergraphs <span aria-hidden="true">↗</span></a></h3><p class="authors"><strong>Junpeng Zhou</strong>, Xiying Yuan, Fan Chen</p><p class="citation"><em>Discrete Applied Mathematics</em> 363 (2025), 131–138</p></li></ol></section><section class="year-group" data-year="2024" aria-label="Publications from 2024"><h2 class="year">2024</h2><ol class="paper-list"><li class="publication" data-year="2024"><h3><a class="paper-link" href="https://doi.org/10.1016/j.dam.2024.06.027" target="_blank" rel="noopener noreferrer">A stability result for Berge-<i>K</i><sub>3,<i>t</i></sub> r-graphs and its applications <span aria-hidden="true">↗</span></a></h3><p class="authors"><strong>Junpeng Zhou</strong>, Xiying Yuan, Wen-Huan Wang</p><p class="citation"><em>Discrete Applied Mathematics</em> 357 (2024), 331–342</p></li><li class="publication" data-year="2024"><h3><a class="paper-link" href="https://www.sciencedirect.com/science/article/pii/S0166218X24000507" target="_blank" rel="noopener noreferrer">Some properties on eccentricity matrices of uniform hypertrees <span aria-hidden="true">↗</span></a></h3><p class="authors"><strong>Junpeng Zhou</strong>, Zhongxun Zhu</p><p class="citation"><em>Discrete Applied Mathematics</em> 349 (2024), 86–95</p></li><li class="publication" data-year="2024"><h3><a class="paper-link" href="https://doi.org/10.2298/FIL2420215Z" target="_blank" rel="noopener noreferrer">Spectral extremal problems for nearly k-uniform hypergraphs <span aria-hidden="true">↗</span></a></h3><p class="authors"><strong>Junpeng Zhou</strong>, Meng Zhang, Zhongxun Zhu, Xiying Yuan</p><p class="citation"><em>Filomat</em> 38(20) (2024), 7215–7234</p></li></ol></section><section class="year-group" data-year="2022" aria-label="Publications from 2022"><h2 class="year">2022</h2><ol class="paper-list"><li class="publication" data-year="2022"><h3>Some properties on α-least eigenvalue of uniform hypergraphs and their applications</h3><p class="authors"><strong>Junpeng Zhou</strong>, Zhongxun Zhu</p><p class="citation"><em>Computational and Applied Mathematics</em> 41 (2022), 94</p></li></ol></section><section class="year-group" data-year="2021" aria-label="Publications from 2021"><h2 class="year">2021</h2><ol class="paper-list"><li class="publication" data-year="2021"><h3><a class="paper-link" href="https://doi.org/10.1007/s00373-021-02332-7" target="_blank" rel="noopener noreferrer">Some bounds for the incidence Q-spectral radius of uniform hypergraphs <span aria-hidden="true">↗</span></a></h3><p class="authors"><strong>Junpeng Zhou</strong>, Zhongxun Zhu, Yu Yang</p><p class="citation"><em>Graphs and Combinatorics</em> 37 (2021), 2065–2077</p></li></ol></section></div>
+<p id="empty" hidden>No matching publications. Try a different search or year.</p>
+</section>
+<section id="contact" class="section contact">
+<h2 class="section-heading">Contact</h2>
+<p>For research discussions or potential collaborations, please feel free to contact me.</p>
+<p><a href="mailto:junpengzhou@shu.edu.cn">junpengzhou@shu.edu.cn</a></p>
+</section>
+</main>
+<footer>© 2026 Junpeng Zhou · Updated December 2026</footer>
+<script>
+(() => {
+const search=document.getElementById('search'),year=document.getElementById('year-filter'),rows=[...document.querySelectorAll('.publication')],groups=[...document.querySelectorAll('.year-group')],count=document.getElementById('count'),empty=document.getElementById('empty');
+const normalize=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+function filter(){const q=normalize(search.value.trim());let n=0;rows.forEach(p=>{p.hidden=Boolean(year.value&&p.dataset.year!==year.value)||!normalize(p.textContent).includes(q);if(!p.hidden)n++});groups.forEach(g=>{g.hidden=!g.querySelector('.publication:not([hidden])')});count.textContent=n+' '+(n===1?'article':'articles');empty.hidden=n!==0}
+search.addEventListener('input',filter);year.addEventListener('change',filter);filter();
+})();
+</script>
+</body>
+</html>
