@@ -24,13 +24,14 @@ h1,h2,h3{line-height:1.2;margin:0}h1{font:normal clamp(46px,7vw,78px)/1.05 Georg
 .intro{font-size:18px;max-width:650px;margin:0 0 18px;line-height:1.75;color:#344a50}
 .button{display:inline-block;color:white;background:var(--accent);padding:10px 17px;border-radius:4px;text-decoration:none;font-weight:bold;font-size:14px;margin-top:12px}
 .button:hover{background:#10564c;color:white}
-.secondary{margin-left:15px;display:inline-block;font-size:14px}
+.hero-actions{display:flex;align-items:center;gap:15px;flex-wrap:wrap;margin-top:24px}.hero-actions .button{margin-top:0}.secondary{display:inline-block;font-size:14px;font-weight:600}
 .profile{border-left:3px solid var(--accent);padding:8px 0 8px 27px;margin-top:15px}
-.portrait{display:block;width:128px;height:128px;object-fit:cover;border-radius:8px;border:1px solid var(--line);margin:0 0 18px}.profile h2{font:normal 23px Georgia,'Times New Roman',serif;margin-bottom:16px}.profile dl{margin:0}.profile dt{font-weight:bold;color:var(--muted);font-size:12px;letter-spacing:.09em;text-transform:uppercase;margin:16px 0 4px}.profile dd{margin:0;overflow-wrap:anywhere;line-height:1.5;font-size:15px}
+.portrait{display:block;width:100%;max-width:280px;height:auto;aspect-ratio:4/3;object-fit:contain;border-radius:8px;border:1px solid var(--line);margin:0 0 18px}.profile h2{font:normal 23px Georgia,'Times New Roman',serif;margin-bottom:16px}.profile dl{margin:0}.profile dt{font-weight:bold;color:var(--muted);font-size:12px;letter-spacing:.09em;text-transform:uppercase;margin:16px 0 4px}.profile dd{margin:0;overflow-wrap:anywhere;line-height:1.5;font-size:15px}
 .section{padding:47px 0;border-bottom:1px solid var(--line)}
 .section-heading{font:normal 35px/1.15 Georgia,'Times New Roman',serif;letter-spacing:-.02em;margin-bottom:20px}
 .research-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
 .topic{border-top:2px solid #96b3a8;padding:15px 0 0}.topic h3{font-size:17px;margin-bottom:6px}.topic p{font-size:15px;color:var(--muted);margin:0}
+.coauthor-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 24px;list-style:none;margin:0;padding:0}.coauthor-list li{display:flex;align-items:center;gap:8px;border-bottom:1px solid var(--line);padding:11px 0}.coauthor-button{font:inherit;font-size:15px;color:var(--accent);background:none;border:0;padding:0;text-align:left;cursor:pointer;text-decoration:underline;text-underline-offset:3px}.coauthor-button:hover{color:#0c463e}.coauthor-count{color:var(--muted);font-size:14px;text-decoration:none}.coauthor-site{font-size:13px;margin-left:auto;white-space:nowrap}.dates{color:var(--muted);font-size:13px}.footer-top{float:right}
 .pub-top{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;flex-wrap:wrap}
 .pub-top .section-heading{margin-bottom:4px}
 .note{font-size:14px;color:var(--muted);margin:8px 0 20px}
@@ -48,27 +49,28 @@ input{flex:1;min-width:180px}select{min-width:130px}
 .authors strong{color:var(--ink);font-weight:700}.citation em{color:#36565a}
 #empty{padding:22px;background:white;border:1px solid var(--line);color:var(--muted)}[hidden]{display:none!important}
 .contact p{margin:8px 0;color:var(--muted)}footer{max-width:var(--max);padding:25px 28px 40px;margin:auto;color:var(--muted);font-size:13px}
-@media(max-width:760px){nav{flex-direction:column;align-items:flex-start;padding:13px 20px;gap:8px}.navlinks{gap:19px}.navlinks a{font-size:13px}main{padding:0 20px}.hero{grid-template-columns:1fr;gap:26px;padding:43px 0 36px}.profile{margin:0}.research-grid{grid-template-columns:1fr;gap:18px}.section{padding:33px 0}.year-group{grid-template-columns:1fr;gap:10px}.year{font-size:23px}.publication h3{font-size:18px}.intro{font-size:16px}.result-count{margin-left:0;width:100%}html{scroll-padding-top:115px}}
+@media(max-width:760px){nav{flex-direction:column;align-items:flex-start;padding:13px 20px;gap:8px}.navlinks{gap:19px}.navlinks a{font-size:13px}main{padding:0 20px}.hero{grid-template-columns:1fr;gap:26px;padding:43px 0 36px}.profile{margin:0}.coauthor-list{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 16px}.coauthor-list li{flex-wrap:wrap}.coauthor-site{margin-left:0}.research-grid{grid-template-columns:1fr;gap:18px}.section{padding:33px 0}.year-group{grid-template-columns:1fr;gap:10px}.year{font-size:23px}.publication h3{font-size:18px}.intro{font-size:16px}.result-count{margin-left:0;width:100%}html{scroll-padding-top:115px}}
+@media(max-width:460px){.coauthor-list{grid-template-columns:1fr}.navlinks{gap:12px}.hero-actions{gap:12px}}
 @media print{header,.toolbar,.button,.secondary,footer{display:none}.hero{padding:15px 0 22px;grid-template-columns:1fr;gap:15px}.profile{padding-left:15px}.section{padding:18px 0}body{background:white;color:black}main{padding:0}.publication{break-inside:avoid}.year-group{grid-template-columns:60px 1fr;gap:10px}.publication h3{font-size:15px}.authors,.citation{font-size:11px}h1{font-size:42px}.section-heading{font-size:25px}a{color:inherit;text-decoration:none}}
 </style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header><nav aria-label="Main navigation"><a class="brand" href="#about">Junpeng Zhou</a><div class="navlinks"><a href="#about">About</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="#contact">Contact</a></div></nav></header>
+<header><nav aria-label="Main navigation"><a class="brand" href="#about">Junpeng Zhou</a><div class="navlinks"><a href="#about">About</a><a href="#research">Research</a><a href="#coauthors">Coauthors</a><a href="#publications">Publications</a><a href="#contact">Contact</a></div></nav></header>
 <main id="main">
 <section class="hero" id="about" aria-labelledby="name">
 <div>
 <div class="names"><h1 id="name">Junpeng Zhou</h1><span class="chinese" lang="zh">周鋆鹏</span></div>
 <p class="role">PhD in Mathematics, Shanghai University</p>
 <p class="intro">I work in graph theory and extremal combinatorics, with a particular interest in Turán-type problems for hypergraphs and the structure of extremal configurations.</p>
-<p class="intro">My doctoral research was carried out at Shanghai University, including a research visit to the Alfréd Rényi Institute of Mathematics in Budapest, Hungary.</p>
-<a class="button" href="#publications">View publications</a><a class="secondary" href="mailto:junpengzhou@shu.edu.cn">Email me</a>
+<p class="intro">I completed my PhD in Mathematics at Shanghai University under the supervision of Professor <a href="https://math.shu.edu.cn/info/1019/3037.htm" target="_blank" rel="noopener noreferrer">Xiying Yuan</a> (September 2023–December 2026). From November 2024 to October 2025, I was a visiting PhD student at the HUN-REN Alfréd Rényi Institute of Mathematics in Budapest, Hungary, hosted by <a href="https://www.renyi.hu/~gerbner/" target="_blank" rel="noopener noreferrer">Dániel Gerbner</a>.</p>
+<div class="hero-actions"><a class="button" href="#publications">View publications</a><a class="secondary" href="https://scholar.google.com/citations?user=vE4E_4sAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">Google Scholar ↗</a><a class="secondary" href="mailto:junpengzhou@shu.edu.cn">Email me</a></div>
 </div>
 <aside class="profile" aria-label="Academic background">
-<img class="portrait" src="Junpeng-Zhou-2.webp" width="128" height="128" alt="Junpeng Zhou">
+<img class="portrait" src="profile-photo.webp" width="2048" height="1536" alt="Junpeng Zhou overlooking a mountain landscape">
 <h2>Academic background</h2>
-<dl><dt>Education</dt><dd>PhD in Mathematics<br>Shanghai University</dd>
-<dt>Research visit</dt><dd>HUN-REN Alfréd Rényi Institute of Mathematics, Budapest</dd>
+<dl><dt>Education</dt><dd>PhD in Mathematics<br>Shanghai University<br><span class="dates">Sep 2023 – Dec 2026</span></dd>
+<dt>Research visit</dt><dd>HUN-REN Alfréd Rényi Institute of Mathematics, Budapest<br><span class="dates">Nov 2024 – Oct 2025</span></dd>
 <dt>Research areas</dt><dd>Extremal graph theory · Hypergraph theory · Spectral graph theory</dd>
 <dt>Email</dt><dd><a href="mailto:junpengzhou@shu.edu.cn">junpengzhou@shu.edu.cn</a></dd></dl>
 </aside>
@@ -76,6 +78,27 @@ input{flex:1;min-width:180px}select{min-width:130px}
 <section id="research" class="section">
 <h2 class="section-heading">Research interests</h2>
 <div class="research-grid"><article class="topic"><h3>Extremal hypergraph theory</h3><p>Turán numbers for Berge hypergraphs, graph expansions, and suspensions.</p></article><article class="topic"><h3>Matching-restricted extremal problems</h3><p>Exact and asymptotic extremal results for hypergraphs with bounded matching number, including generalized Turán problems.</p></article><article class="topic"><h3>Spectral extremal problems</h3><p>Spectral radii and extremal structures of graphs and uniform hypergraphs.</p></article></div>
+</section>
+<section id="coauthors" class="section">
+<h2 class="section-heading">Coauthors</h2>
+<p class="note">Joint published or accepted papers. Select a name to view our shared publications.</p>
+<ul class="coauthor-list">
+<li><button type="button" class="coauthor-button" data-name="Yuhang Bai" aria-label="Yuhang Bai: 2 joint papers">Yuhang Bai <span class="coauthor-count">(2)</span></button><a class="coauthor-site" href="https://yuhang-bai.github.io/" target="_blank" rel="noopener noreferrer" aria-label="Yuhang Bai academic homepage">Website ↗</a></li>
+<li><button type="button" class="coauthor-button" data-name="Fan Chen" aria-label="Fan Chen: 1 joint paper">Fan Chen <span class="coauthor-count">(1)</span></button></li>
+<li><button type="button" class="coauthor-button" data-name="Xin Cheng" aria-label="Xin Cheng: 2 joint papers">Xin Cheng <span class="coauthor-count">(2)</span></button></li>
+<li><button type="button" class="coauthor-button" data-name="Dániel Gerbner" aria-label="Dániel Gerbner: 4 joint papers">Dániel Gerbner <span class="coauthor-count">(4)</span></button><a class="coauthor-site" href="https://www.renyi.hu/~gerbner/" target="_blank" rel="noopener noreferrer" aria-label="Dániel Gerbner academic homepage">Website ↗</a></li>
+<li><button type="button" class="coauthor-button" data-name="Hilal Hama Karim" aria-label="Hilal Hama Karim: 2 joint papers">Hilal Hama Karim <span class="coauthor-count">(2)</span></button></li>
+<li><button type="button" class="coauthor-button" data-name="Shujing Miao" aria-label="Shujing Miao: 1 joint paper">Shujing Miao <span class="coauthor-count">(1)</span></button></li>
+<li><button type="button" class="coauthor-button" data-name="Casey Tompkins" aria-label="Casey Tompkins: 1 joint paper">Casey Tompkins <span class="coauthor-count">(1)</span></button></li>
+<li><button type="button" class="coauthor-button" data-name="Wen-Huan Wang" aria-label="Wen-Huan Wang: 1 joint paper">Wen-Huan Wang <span class="coauthor-count">(1)</span></button></li>
+<li><button type="button" class="coauthor-button" data-name="Yichen Wang" aria-label="Yichen Wang: 2 joint papers">Yichen Wang <span class="coauthor-count">(2)</span></button></li>
+<li><button type="button" class="coauthor-button" data-name="Yu Yang" aria-label="Yu Yang: 1 joint paper">Yu Yang <span class="coauthor-count">(1)</span></button></li>
+<li><button type="button" class="coauthor-button" data-name="Zixuan Yang" aria-label="Zixuan Yang: 2 joint papers">Zixuan Yang <span class="coauthor-count">(2)</span></button></li>
+<li><button type="button" class="coauthor-button" data-name="Xiying Yuan" aria-label="Xiying Yuan: 7 joint papers">Xiying Yuan <span class="coauthor-count">(7)</span></button><a class="coauthor-site" href="https://math.shu.edu.cn/info/1019/3037.htm" target="_blank" rel="noopener noreferrer" aria-label="Xiying Yuan academic homepage">Website ↗</a></li>
+<li><button type="button" class="coauthor-button" data-name="Meng Zhang" aria-label="Meng Zhang: 1 joint paper">Meng Zhang <span class="coauthor-count">(1)</span></button></li>
+<li><button type="button" class="coauthor-button" data-name="Xiamiao Zhao" aria-label="Xiamiao Zhao: 2 joint papers">Xiamiao Zhao <span class="coauthor-count">(2)</span></button></li>
+<li><button type="button" class="coauthor-button" data-name="Zhongxun Zhu" aria-label="Zhongxun Zhu: 4 joint papers">Zhongxun Zhu <span class="coauthor-count">(4)</span></button></li>
+</ul>
 </section>
 <section id="publications" class="section">
 <div class="pub-top"><h2 class="section-heading">Publications</h2></div>
@@ -91,13 +114,22 @@ input{flex:1;min-width:180px}select{min-width:130px}
 <p><a href="mailto:junpengzhou@shu.edu.cn">junpengzhou@shu.edu.cn</a></p>
 </section>
 </main>
-<footer>© 2026 Junpeng Zhou · Updated December 2026</footer>
+<footer>© 2026 Junpeng Zhou · Updated December 2026 <a class="footer-top" href="#about">Back to top ↑</a></footer>
 <script>
 (() => {
 const search=document.getElementById('search'),year=document.getElementById('year-filter'),rows=[...document.querySelectorAll('.publication')],groups=[...document.querySelectorAll('.year-group')],count=document.getElementById('count'),empty=document.getElementById('empty');
 const normalize=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
 function filter(){const q=normalize(search.value.trim());let n=0;rows.forEach(p=>{p.hidden=Boolean(year.value&&p.dataset.year!==year.value)||!normalize(p.textContent).includes(q);if(!p.hidden)n++});groups.forEach(g=>{g.hidden=!g.querySelector('.publication:not([hidden])')});count.textContent=n+' '+(n===1?'article':'articles');empty.hidden=n!==0}
 search.addEventListener('input',filter);year.addEventListener('change',filter);filter();
+document.querySelectorAll('.coauthor-button').forEach(button=>{
+  button.addEventListener('click',()=>{
+    search.value=button.dataset.name;
+    year.value='';
+    filter();
+    document.getElementById('publications').scrollIntoView({behavior:'smooth',block:'start'});
+    search.focus({preventScroll:true});
+  });
+});
 })();
 </script>
 </body>
