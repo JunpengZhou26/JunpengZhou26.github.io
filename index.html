@@ -6,6 +6,9 @@
 <meta name="description" content="Junpeng Zhou — mathematics, extremal combinatorics, graph theory and hypergraph Turán problems. Academic research and publications.">
 <meta name="theme-color" content="#f9f8f4">
 <title>Junpeng Zhou | Mathematics</title>
+<script>
+(function(){try{var t=localStorage.getItem('jp-theme');if(t!=='light'&&t!=='dark')t=window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.dataset.theme=t;}catch(e){document.documentElement.dataset.theme='light';}})();
+</script>
 <style>
 :root{--ink:#172d35;--muted:#526267;--accent:#17695d;--paper:#f9f8f4;--line:#d9dfd9;--white:#fff;--max:1120px}
 *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:95px}
@@ -51,11 +54,35 @@ input{flex:1;min-width:180px}select{min-width:130px}
 @media(max-width:760px){nav{flex-direction:column;align-items:flex-start;padding:13px 20px;gap:8px}.navlinks{gap:19px}.navlinks a{font-size:13px}main{padding:0 20px}.hero{grid-template-columns:1fr;gap:26px;padding:43px 0 36px}.profile{margin:0}.coauthor-list{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 16px}.coauthor-list li{flex-wrap:wrap}.coauthor-site{margin-left:0}.research-grid{grid-template-columns:1fr;gap:18px}.section{padding:33px 0}.year-group{grid-template-columns:1fr;gap:10px}.year{font-size:23px}.publication h3{font-size:18px}.intro{font-size:16px}.result-count{margin-left:0;width:100%}html{scroll-padding-top:115px}}
 @media(max-width:460px){.coauthor-list{grid-template-columns:1fr}.navlinks{gap:12px}.hero-actions{gap:12px}}
 @media print{header,.toolbar,.button,.secondary,footer{display:none}.hero{padding:15px 0 22px;grid-template-columns:1fr;gap:15px}.profile{padding-left:15px}.section{padding:18px 0}body{background:white;color:black}main{padding:0}.publication{break-inside:avoid}.year-group{grid-template-columns:60px 1fr;gap:10px}.publication h3{font-size:15px}.authors,.citation{font-size:11px}h1{font-size:42px}.section-heading{font-size:25px}a{color:inherit;text-decoration:none}}
+
+:root{color-scheme:light}
+html[data-theme="dark"]{color-scheme:dark;--ink:#e3ece9;--muted:#b2c1bf;--accent:#85cbb8;--paper:#142024;--line:#34484b;--white:#213033}
+html[data-theme="dark"] header{background:rgba(20,32,36,.96)}
+html[data-theme="dark"] .intro{color:#d2dfdc}
+html[data-theme="dark"] .citation em{color:#b3d4cd}
+html[data-theme="dark"] .publication{border-color:var(--line)}
+html[data-theme="dark"] input,html[data-theme="dark"] select,html[data-theme="dark"] #empty,html[data-theme="dark"] .skip{background:var(--white);border-color:var(--line)}
+html[data-theme="dark"] a:hover,html[data-theme="dark"] .coauthor-button:hover{color:#b6eadb}
+html[data-theme="dark"] .button{background:#31786b;color:#fff}
+html[data-theme="dark"] .button:hover{background:#429282;color:#fff}
+.navlinks{margin-left:auto}
+.theme-toggle{flex:0 0 auto;display:inline-grid;place-items:center;width:36px;height:36px;border:1px solid var(--line);border-radius:50%;background:transparent;color:var(--ink);cursor:pointer;padding:0;font:normal 24px/1 Arial,sans-serif;transition:background-color .15s ease}
+.theme-toggle:hover{background:var(--white);color:var(--accent)}
+.theme-toggle:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.portrait{max-width:225px}
+.hypergraph-figures{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;max-width:420px;margin-top:29px;padding-top:20px;border-top:1px solid var(--line)}
+.hypergraph-figures figure{margin:0;min-width:0;text-align:center}
+.hypergraph-figures canvas{display:block;width:min(100%,180px);height:auto;margin:0 auto 5px}
+.hypergraph-figures figcaption{font-size:13px;color:var(--muted);line-height:1.5}
+.hypergraph-figures figcaption i{font-family:Georgia,'Times New Roman',serif}
+@media(max-width:760px){nav{position:relative}.navlinks{margin-left:0}.theme-toggle{position:absolute;top:9px;right:20px}.brand{padding-right:46px}.hypergraph-figures{max-width:370px;margin-top:25px;gap:15px}.portrait{max-width:210px}}
+@media(max-width:380px){.hypergraph-figures{gap:10px}.hypergraph-figures figcaption{font-size:12px}}
+@media print{html[data-theme="dark"]{color-scheme:light;--ink:#172d35;--muted:#526267;--accent:#17695d;--line:#d9dfd9;--white:#fff}html[data-theme="dark"] .intro,html[data-theme="dark"] .citation em{color:#344a50}.theme-toggle,.hypergraph-figures{display:none}}
 </style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header><nav aria-label="Main navigation"><a class="brand" href="#about">Junpeng Zhou</a><div class="navlinks"><a href="#about">About</a><a href="#research">Research</a><a href="#coauthors">Coauthors</a><a href="#publications">Publications</a><a href="#honors">Honors</a><a href="#contact">Contact</a></div></nav></header>
+<header><nav aria-label="Main navigation"><a class="brand" href="#about">Junpeng Zhou</a><div class="navlinks"><a href="#about">About</a><a href="#research">Research</a><a href="#coauthors">Coauthors</a><a href="#publications">Publications</a><a href="#honors">Honors</a><a href="#contact">Contact</a></div><button type="button" class="theme-toggle" id="theme-toggle" aria-label="Switch to dark mode" aria-pressed="false" title="Dark mode">☾</button></nav></header>
 <main id="main">
 <section class="hero" id="about" aria-labelledby="name">
 <div>
@@ -64,6 +91,10 @@ input{flex:1;min-width:180px}select{min-width:130px}
 <p class="intro">I work in graph theory and extremal combinatorics, with a particular interest in Turán-type problems for hypergraphs and the structure of extremal configurations.</p>
 <p class="intro">I completed my PhD in Mathematics at Shanghai University under the supervision of Professor <a href="https://math.shu.edu.cn/info/1019/3037.htm" target="_blank" rel="noopener noreferrer">Xiying Yuan</a> (September 2023–December 2026). From November 2024 to October 2025, I was a visiting PhD student at the HUN-REN Alfréd Rényi Institute of Mathematics in Budapest, Hungary, hosted by <a href="https://www.renyi.hu/~gerbner/" target="_blank" rel="noopener noreferrer">Dániel Gerbner</a>, with support from the China Scholarship Council (CSC).</p>
 <div class="hero-actions"><a class="button" href="#publications">View publications</a><a class="secondary" href="https://scholar.google.com/citations?user=vE4E_4sAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">Google Scholar ↗</a><a class="secondary" href="mailto:junpengzhou@shu.edu.cn">Email me</a></div>
+<div class="hypergraph-figures" aria-label="Examples of 3-uniform hypergraphs">
+<figure><canvas id="tetrahedron-diagram" width="420" height="300" role="img" aria-label="Complete 3-uniform hypergraph on four vertices, with its four triangular faces as hyperedges">Tetrahedron: four vertices and four hyperedges.</canvas><figcaption>Tetrahedron, <i>K</i><sub>4</sub><sup>(3)</sup></figcaption></figure>
+<figure><canvas id="fano-diagram" width="420" height="300" role="img" aria-label="Fano plane: seven points and seven lines, each line representing a three-vertex hyperedge">Fano plane: seven vertices and seven hyperedges.</canvas><figcaption>Fano plane</figcaption></figure>
+</div>
 </div>
 <aside class="profile" aria-label="Academic background">
 <img class="portrait" src="profile-photo.webp" width="2048" height="1536" alt="Junpeng Zhou overlooking a mountain landscape">
@@ -108,7 +139,7 @@ input{flex:1;min-width:180px}select{min-width:130px}
 </section>
 <section id="honors" class="section">
 <h2 class="section-heading">Honors &amp; Awards</h2>
-<div class="awards-group"><h3>Scholarships and academic honors</h3>
+<div class="awards-group"><h3>Scholarships</h3>
 <ul class="award-list">
 <li><span class="award-name"><strong>National Scholarship for Doctoral Students</strong></span><time datetime="2025-12">Dec 2025</time></li>
 <li><span class="award-name"><strong>National Scholarship for Doctoral Students</strong></span><time datetime="2024-12">Dec 2024</time></li>
@@ -146,6 +177,34 @@ document.querySelectorAll('.coauthor-button').forEach(button=>{
     search.focus({preventScroll:true});
   });
 });
+})();
+</script>
+<script>
+(function(){
+  const root=document.documentElement, toggle=document.getElementById('theme-toggle'), themeMeta=document.querySelector('meta[name="theme-color"]');
+  function diagram(id,draw){const c=document.getElementById(id);if(!c||!c.getContext)return;const ctx=c.getContext('2d');if(!ctx)return;ctx.setTransform(2,0,0,2,0,0);ctx.clearRect(0,0,210,150);ctx.lineCap='round';ctx.lineJoin='round';draw(ctx);}
+  function redraw(){
+    const dark=root.dataset.theme==='dark', palette=dark?{edge:'#8bc7b8',blue:'#8eb6db',gold:'#e1bf7e',node:'#d7e8e4',wash:'rgba(131,198,180,.12)',faces:['rgba(95,157,197,.35)','rgba(120,192,165,.27)','rgba(221,186,115,.25)']}:{edge:'#377d72',blue:'#577da0',gold:'#ad823c',node:'#203e45',wash:'rgba(118,177,160,.17)',faces:['rgba(104,153,188,.30)','rgba(94,170,142,.32)','rgba(200,162,87,.28)']};
+    function line(ctx,a,b,color,width=1.7){ctx.beginPath();ctx.moveTo(...a);ctx.lineTo(...b);ctx.strokeStyle=color;ctx.lineWidth=width;ctx.stroke();}
+    function face(ctx,pts,color){ctx.beginPath();ctx.moveTo(...pts[0]);for(const p of pts.slice(1))ctx.lineTo(...p);ctx.closePath();ctx.fillStyle=color;ctx.fill();}
+    function node(ctx,p){ctx.beginPath();ctx.arc(p[0],p[1],4.1,0,Math.PI*2);ctx.fillStyle=palette.node;ctx.fill();ctx.strokeStyle=dark?'#142024':'#f9f8f4';ctx.lineWidth=1.1;ctx.stroke();}
+    diagram('tetrahedron-diagram',ctx=>{
+      const a=[105,13],b=[27,125],c=[183,125],d=[105,88],v=[a,b,c,d];
+      face(ctx,[a,b,c],palette.wash);face(ctx,[a,b,d],palette.faces[0]);face(ctx,[a,c,d],palette.faces[1]);face(ctx,[b,c,d],palette.faces[2]);
+      for(let i=0;i<v.length;i++)for(let j=i+1;j<v.length;j++)line(ctx,v[i],v[j],palette.edge,1.5);
+      v.forEach(p=>node(ctx,p));
+    });
+    diagram('fano-diagram',ctx=>{
+      const a=[105,12],b=[36,132],c=[174,132],ab=[70.5,72],ac=[139.5,72],bc=[105,132],o=[105,92];
+      [[a,b],[b,c],[c,a]].forEach(([u,v])=>line(ctx,u,v,palette.edge,1.8));
+      [[a,bc],[b,ac],[c,ab]].forEach(([u,v])=>line(ctx,u,v,palette.blue,1.7));
+      ctx.beginPath();ctx.arc(105,92,40,0,Math.PI*2);ctx.lineWidth=1.9;ctx.strokeStyle=palette.gold;ctx.stroke();
+      [a,b,c,ab,ac,bc,o].forEach(p=>node(ctx,p));
+    });
+  }
+  function apply(theme,persist){root.dataset.theme=theme;const dark=theme==='dark';toggle.textContent=dark?'☀':'☾';toggle.setAttribute('aria-label',dark?'Switch to light mode':'Switch to dark mode');toggle.setAttribute('aria-pressed',String(dark));toggle.title=dark?'Light mode':'Dark mode';if(themeMeta)themeMeta.content=dark?'#142024':'#f9f8f4';if(persist){try{localStorage.setItem('jp-theme',theme);}catch(e){}}redraw();}
+  apply(root.dataset.theme==='dark'?'dark':'light',false);
+  toggle.addEventListener('click',()=>apply(root.dataset.theme==='dark'?'light':'dark',true));
 })();
 </script>
 </body>
